@@ -1,0 +1,244 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9/"
+     xml:base="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-9="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#belongsTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#belongsTo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Departement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#offersCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#offersCourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Departement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#takesCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#takesCourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#teaches -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#teaches">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Teacher"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#courseCode -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#courseCode"/>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#hasName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#hasName">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#studentID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#studentID">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Course -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Course"/>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Departement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Departement"/>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Person -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Person"/>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Student -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Student">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Person"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Teacher"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Teacher -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Teacher">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#BouhadjarRamzi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#BouhadjarRamzi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Student"/>
+        <untitled-ontology-9:takesCourse rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#CS101"/>
+        <untitled-ontology-9:hasName>Bouhadjar Ramzi</untitled-ontology-9:hasName>
+        <untitled-ontology-9:studentID>rbhdev</untitled-ontology-9:studentID>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#BounaderMedRafik -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#BounaderMedRafik">
+        <rdf:type rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Student"/>
+        <untitled-ontology-9:takesCourse rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#CS201"/>
+        <untitled-ontology-9:hasName>Bounader Med Rafik</untitled-ontology-9:hasName>
+        <untitled-ontology-9:studentID>bmed</untitled-ontology-9:studentID>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#CS101 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#CS101">
+        <rdf:type rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Course"/>
+        <untitled-ontology-9:belongsTo rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#ComputerScience"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#CS201 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#CS201">
+        <rdf:type rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Course"/>
+        <untitled-ontology-9:belongsTo rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#ComputerScience"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#ComputerScience -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#ComputerScience">
+        <rdf:type rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Departement"/>
+        <untitled-ontology-9:offersCourse rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#CS101"/>
+        <untitled-ontology-9:offersCourse rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#CS201"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#HaraouiKoceila -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#HaraouiKoceila">
+        <rdf:type rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Student"/>
+        <untitled-ontology-9:takesCourse rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#CS201"/>
+        <untitled-ontology-9:hasName>Haraoui Kouceila</untitled-ontology-9:hasName>
+        <untitled-ontology-9:studentID>axel</untitled-ontology-9:studentID>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Makhlouf -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Makhlouf">
+        <rdf:type rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Teacher"/>
+        <untitled-ontology-9:belongsTo rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#ComputerScience"/>
+        <untitled-ontology-9:teaches rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#CS101"/>
+        <untitled-ontology-9:hasName>Madame Makhlouf</untitled-ontology-9:hasName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Mathematics -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Mathematics">
+        <rdf:type rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Departement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Tachouch -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Tachouch">
+        <rdf:type rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Teacher"/>
+        <untitled-ontology-9:belongsTo rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#Mathematics"/>
+        <untitled-ontology-9:teaches rdf:resource="http://www.semanticweb.org/bmed/ontologies/2025/11/untitled-ontology-9#CS201"/>
+        <untitled-ontology-9:hasName>Madame Tachouch</untitled-ontology-9:hasName>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
